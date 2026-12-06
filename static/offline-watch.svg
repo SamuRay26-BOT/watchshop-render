@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">Иллюстрация часового механизма</title>
+  <desc id="desc">Стилизованный механизм часов в графитовых и золотых оттенках для отображения без интернета.</desc>
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#26323a"/><stop offset=".62" stop-color="#121a20"/><stop offset="1" stop-color="#080d13"/></radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5d58a"/><stop offset=".35" stop-color="#a97830"/><stop offset=".62" stop-color="#e4bd68"/><stop offset="1" stop-color="#67471f"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#89939a"/><stop offset=".35" stop-color="#303941"/><stop offset=".7" stop-color="#68737a"/><stop offset="1" stop-color="#1b2228"/></linearGradient>
+    <radialGradient id="jewel"><stop stop-color="#e8a5a0"/><stop offset=".35" stop-color="#9e373d"/><stop offset="1" stop-color="#310f19"/></radialGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="10"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="brushed" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 1h8M0 5h8" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1200" height="850" fill="url(#bg)"/>
+  <path d="M0 730 750 0h450v850H0Z" fill="#080d12" opacity=".3"/>
+  <g transform="translate(640 430) rotate(-16)" filter="url(#shadow)">
+    <circle r="330" fill="#11171b" stroke="url(#brass)" stroke-width="13"/>
+    <circle r="310" fill="url(#brushed)" stroke="#d6b366" stroke-opacity=".38" stroke-width="2"/>
+    <circle r="278" fill="none" stroke="url(#steel)" stroke-width="24" stroke-dasharray="4 11"/>
+    <circle r="251" fill="none" stroke="#b88c4a" stroke-opacity=".65" stroke-width="2"/>
+    <g fill="none" stroke="#e6c278" stroke-opacity=".72" stroke-width="3">
+      <circle r="226"/><circle r="190"/><circle r="142"/><circle r="96"/>
+      <path d="M0-226v-19M0 226v-19M-226 0h19M226 0h-19M-160-160l14 14M160 160l-14-14M160-160l-14 14M-160 160l14-14"/>
+      <path d="M-190 0h380M0-190v380M-134-134l268 268M134-134-134 134" stroke-opacity=".28"/>
+    </g>
+    <g fill="#1b2225" stroke="url(#brass)" stroke-width="7">
+      <circle cx="-104" cy="-74" r="86"/><circle cx="116" cy="-111" r="61"/><circle cx="124" cy="116" r="94"/><circle cx="-137" cy="137" r="51"/>
+    </g>
+    <g fill="none" stroke="url(#steel)" stroke-width="11">
+      <circle cx="-104" cy="-74" r="65"/><circle cx="116" cy="-111" r="43"/><circle cx="124" cy="116" r="72"/>
+    </g>
+    <g fill="none" stroke="#d4b268" stroke-width="5" stroke-linecap="round">
+      <path d="M-104-139v130l58 31M116-154v86l-44 28M124 44v72l54 45M-137 99v40l26 18"/>
+      <path d="M-26-20c24-44 72-52 102-24 21 20 20 52 1 72M-68 57c31 33 89 36 121 6" stroke-width="2"/>
+    </g>
+    <g fill="url(#jewel)" stroke="#f2c6a1" stroke-width="3">
+      <circle cx="-104" cy="-74" r="12"/><circle cx="116" cy="-111" r="10"/><circle cx="124" cy="116" r="13"/><circle cx="0" cy="0" r="15"/><circle cx="-137" cy="137" r="8"/>
+    </g>
+    <g fill="url(#brass)"><circle cx="0" cy="-226" r="5"/><circle cx="226" cy="0" r="5"/><circle cx="0" cy="226" r="5"/><circle cx="-226" cy="0" r="5"/></g>
+  </g>
+  <g transform="translate(1030 120)" opacity=".82">
+    <circle r="88" fill="#10171c" stroke="url(#brass)" stroke-width="6"/><circle r="72" fill="none" stroke="#d6b366" stroke-opacity=".6" stroke-width="2"/>
+    <g stroke="url(#brass)" stroke-width="4" stroke-linecap="round"><path d="M0-58v12M58 0H46M0 58V46M-58 0h12M41-41l-9 9M41 41l-9-9M-41 41l9-9M-41-41l9 9"/><path d="M0 0 27-19M0 0-27-18" stroke-width="5"/></g><circle r="7" fill="#e5c177"/>
+  </g>
+  <path d="M75 770h370" stroke="url(#brass)" stroke-width="2" opacity=".5"/>
+  <text x="78" y="812" fill="#d3b36d" font-family="Georgia,serif" font-size="20" letter-spacing="6">PRECISION · CRAFT · TIME</text>
+</svg>

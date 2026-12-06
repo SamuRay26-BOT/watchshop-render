@@ -1,0 +1,3 @@
+# SQLite/offline mode uses only the Python standard library.
+# Render/Neon PostgreSQL mode uses this driver; keep DATABASE_URL in service secrets.
+psycopg[binary]>=3.2,<4

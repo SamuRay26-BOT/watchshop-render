@@ -1,0 +1,31 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local and demonstration data
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+workshop.db
+workshop.db-shm
+workshop.db-wal
+data/
+backups/
+
+# Runtime output and generated backups/packages
+server.log
+*.log
+__pycache__/
+*.py[cod]
+dist/
+python/
+*.zip
+*.exe
+АРМ_часовой_мастерской_Клиент/
+
+# Local launch state
+server.url
+client_mode.flag
+*.pid

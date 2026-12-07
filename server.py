@@ -230,9 +230,11 @@ class Handler(SimpleHTTPRequestHandler):
  def auth_token(self): return self.headers.get('Authorization','').removeprefix('Bearer ').strip()
  def client_ip(self):
   peer=self.client_address[0]
-  # Only trust Cloudflare's client address header when the local socket peer is
-  # loopback (the app is intentionally bound locally behind the tunnel).
-  if peer in ('127.0.0.1','::1'):
+  # The local Tailscale bridge connects over loopback. Render also places
+  # trusted Cloudflare/Render proxies in front of the service and provides
+  # RENDER_SERVICE_ID at runtime, so trust the overwritten CF header there.
+  # Do not trust caller-supplied forwarding headers on arbitrary direct hosts.
+  if peer in ('127.0.0.1','::1') or (PLATFORM_PUBLIC_INGRESS and os.environ.get('RENDER_SERVICE_ID')):
    forwarded=self.headers.get('CF-Connecting-IP','').strip()
    try: return str(ipaddress.ip_address(forwarded))
    except ValueError: pass
